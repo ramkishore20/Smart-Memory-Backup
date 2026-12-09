@@ -1,0 +1,21 @@
+# Android build files
+*.apk
+*.aab
+/build/
+/app/build/
+
+# Gradle
+.gradle/
+local.properties
+
+# IDE files
+.idea/
+*.iml
+
+# ML models
+*.tflite
+*.onnx
+
+# OS files
+.DS_Store
+Thumbs.db

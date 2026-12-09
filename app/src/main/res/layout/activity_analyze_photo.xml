@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔍 Analyze Photo"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
+
+        <!-- Select Photo Button -->
+        <Button
+            android:id="@+id/btnSelectPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📷 SELECT PHOTO TO ANALYZE"
+            android:textStyle="bold"
+            android:backgroundTint="#FF9800"/>
+
+        <!-- Photo Preview -->
+        <ImageView
+            android:id="@+id/ivAnalyzePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="16dp"
+            android:scaleType="centerCrop"
+            android:background="#EEEEEE"
+            android:contentDescription="Photo to analyze"/>
+
+        <!-- Analysis Status -->
+        <TextView
+            android:id="@+id/tvAnalysisStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Select a photo to begin analysis"
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:background="#E3F2FD"/>
+
+        <!-- Match Results -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Match Results:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvMatchResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="No results yet"
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:background="#FFF9C4"
+            android:minHeight="100dp"/>
+
+        <!-- Upload Accounts -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Destinations:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvUploadAccounts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="No destinations yet"
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:background="#C8E6C9"
+            android:minHeight="60dp"/>
+
+        <!-- Upload Button -->
+        <Button
+            android:id="@+id/btnUploadAnalyzed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="☁️ UPLOAD TO MATCHED ACCOUNTS"
+            android:textStyle="bold"
+            android:backgroundTint="#4CAF50"
+            android:enabled="false"/>
+
+    </LinearLayout>
+</ScrollView>

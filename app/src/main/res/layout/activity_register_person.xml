@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- ===================== -->
+        <!-- HEADER CARD           -->
+        <!-- ===================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="24dp"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👤"
+                android:textSize="48sp"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Register New Person"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A2E"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Link a person's face to a Google account"
+                android:textSize="13sp"
+                android:textColor="#6B7280"
+                android:gravity="center"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+        <!-- ===================== -->
+        <!-- SECTION LABEL         -->
+        <!-- ===================== -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PERSONAL INFORMATION"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#6B7280"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- ===================== -->
+        <!-- PERSON DETAILS CARD   -->
+        <!-- ===================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp"
+            android:elevation="2dp">
+
+            <!-- Name Label -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Full Name"
+                android:textSize="13sp"
+                android:textColor="#374151"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Name Input -->
+            <EditText
+                android:id="@+id/etPersonName"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="e.g. Sister, Mom, John"
+                android:textColorHint="#9CA3AF"
+                android:inputType="textPersonName"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:background="@drawable/edittext_background"
+                android:textSize="15sp"
+                android:textColor="#1A1A2E"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Account Label -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Linked Google Account"
+                android:textSize="13sp"
+                android:textColor="#374151"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Account Spinner -->
+            <Spinner
+                android:id="@+id/spinnerAccounts"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/spinner_background"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"/>
+
+        </LinearLayout>
+
+        <!-- ===================== -->
+        <!-- SECTION LABEL         -->
+        <!-- ===================== -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FACE RECOGNITION"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#6B7280"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- ===================== -->
+        <!-- FACE SCANNING CARD    -->
+        <!-- ===================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp"
+            android:elevation="2dp">
+
+            <!-- Instructions -->
+            <TextView
+                android:id="@+id/tvScanInstructions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select 3–5 clear front-facing photos with good lighting"
+                android:textSize="13sp"
+                android:textColor="#6B7280"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Photo Preview Box -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="260dp"
+                android:background="@drawable/preview_background"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp">
+
+                <!-- Placeholder shown when no photo -->
+                <LinearLayout
+                    android:id="@+id/tvCameraPlaceholder"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📷"
+                        android:textSize="48sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="No photo selected"
+                        android:textSize="15sp"
+                        android:textColor="#9CA3AF"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tap the button below to choose"
+                        android:textSize="12sp"
+                        android:textColor="#D1D5DB"
+                        android:layout_marginTop="4dp"/>
+
+                </LinearLayout>
+
+                <!-- Preview Image -->
+                <ImageView
+                    android:id="@+id/ivCameraPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone"
+                    android:contentDescription="Photo preview"/>
+
+            </LinearLayout>
+
+            <!-- Select Photo Button -->
+            <Button
+                android:id="@+id/btnCapturePhoto"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="📷  Select Photo from Gallery"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#4285F4"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Progress Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/progress_background"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <!-- Count Text -->
+                <TextView
+                    android:id="@+id/tvCapturedCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Selected: 0 / 3"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#4285F4"
+                    android:gravity="center"
+                    android:layout_marginBottom="10dp"/>
+
+                <!-- Progress Bar -->
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="6dp"
+                    android:max="3"
+                    android:progress="0"
+                    android:progressTint="#4CAF50"
+                    android:progressBackgroundTint="#E5E7EB"/>
+
+            </LinearLayout>
+
+            <!-- Thumbnails Row -->
+            <LinearLayout
+                android:id="@+id/llThumbnails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+        <!-- ===================== -->
+        <!-- ACTION BUTTONS        -->
+        <!-- ===================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="16dp">
+
+            <!-- Cancel -->
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:text="Cancel"
+                android:textStyle="bold"
+                android:textColor="#6B7280"
+                android:backgroundTint="#F3F4F6"
+                android:layout_marginEnd="8dp"/>
+
+            <!-- Save -->
+            <Button
+                android:id="@+id/btnSavePerson"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:text="💾  Save Person"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#9CA3AF"
+                android:layout_marginStart="8dp"
+                android:enabled="false"/>
+
+        </LinearLayout>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔒 All face data is stored securely on your device only"
+            android:textSize="12sp"
+            android:textColor="#9CA3AF"
+            android:gravity="center"
+            android:paddingBottom="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
