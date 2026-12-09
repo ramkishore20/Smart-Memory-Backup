@@ -311,7 +311,7 @@ that millions of people face every day.
 ## 👨‍💻 Author
 
 **Thirumurugan**
-- GitHub: [@Thirumurugan2730](https://github.com/Thirumurugan2730)
+- GitHub: [@ramkishore20](https://github.com/Thirumurugan2730)
 - Project: [SmartBackup](https://github.com/Thirumurugan2730/SamrtBackup)
 
 ---
